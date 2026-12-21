@@ -1,0 +1,27 @@
+{
+  "name": "أثر محمد منير — صدقة جارية",
+  "short_name": "أثر محمد منير",
+  "description": "مصحف كامل وأذكار ودعاء وتسبيح ومواقيت صلاة، صدقة جارية على روح محمد منير.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#0a0c0f",
+  "theme_color": "#0a0c0f",
+  "categories": ["lifestyle", "books", "education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "المصحف", "url": "./index.html#quran", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "الأذكار", "url": "./index.html#adhkar" },
+    { "name": "مواقيت الصلاة", "url": "./index.html#prayer" },
+    { "name": "سيرته", "url": "./index.html#seerah" }
+  ]
+}
