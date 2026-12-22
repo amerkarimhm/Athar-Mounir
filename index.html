@@ -212,6 +212,34 @@ select,input[type=number]{background:var(--surface);border:1px solid var(--line)
 .tl-i .yr{font-size:.7rem;color:var(--bronze-2);margin-bottom:2px}
 .tl-i p{font-size:.86rem;color:var(--ink-soft);margin:4px 0 0}
 
+/* ============ كلمة حق ============ */
+.haqq-card{display:block;width:100%;margin-top:12px;padding:16px 16px 14px;border-radius:var(--r-lg);text-align:right;
+  background:radial-gradient(420px 190px at 88% -25%, rgba(200,161,90,.22), transparent 70%),linear-gradient(180deg,#1a212a,#11161b);
+  border:1px solid rgba(200,161,90,.38);box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.haqq-card:active{transform:scale(.99)}
+.haqq-card .tag{display:inline-flex;align-items:center;gap:6px;font-size:.66rem;color:var(--bronze-2);
+  border:1px solid rgba(200,161,90,.35);background:rgba(200,161,90,.10);padding:3px 10px;border-radius:999px}
+.haqq-card h3{font-size:1.14rem;margin:10px 0 6px}
+.haqq-card p{margin:0;font-size:.85rem;color:var(--ink-soft);line-height:1.9}
+.haqq-card .more{display:flex;align-items:center;justify-content:space-between;margin-top:12px;color:var(--bronze-2);font-size:.8rem}
+.haqq-head{border-radius:var(--r-lg);border:1px solid rgba(200,161,90,.30);padding:20px 18px 18px;
+  background:radial-gradient(520px 220px at 50% -35%, rgba(200,161,90,.20), transparent 72%),linear-gradient(180deg,#171d24,#0e1216)}
+.haqq-head .tag{display:inline-flex;font-size:.66rem;color:var(--bronze-2);border:1px solid rgba(200,161,90,.35);
+  background:rgba(200,161,90,.10);padding:3px 10px;border-radius:999px}
+.haqq-head h1{font-size:1.42rem;margin:12px 0 8px;letter-spacing:.3px}
+.haqq-lead{font-family:var(--font-q);font-size:1.1rem;line-height:2.15;color:var(--ink);margin:0}
+.haqq-h{font-size:.98rem;color:var(--bronze-2);margin:0 0 8px;letter-spacing:.2px}
+.haqq-p{margin:0;font-size:.92rem;line-height:2.05;color:var(--ink-soft)}
+.haqq-p+.haqq-p{margin-top:10px}
+.qv{margin:12px 0 0;padding:14px 15px;border-radius:var(--r-md);background:rgba(200,161,90,.06);border:1px solid rgba(200,161,90,.22)}
+.qv .t{font-family:var(--font-q);font-size:1.16rem;line-height:2.3;color:#f5f0e6}
+.qv .r{display:block;margin-top:9px;font-size:.72rem;color:var(--bronze-2)}
+.hd{margin:12px 0 0;padding:14px 15px;border-radius:var(--r-md);background:var(--surface);border:1px solid var(--line-soft)}
+.hd .t{font-family:var(--font-q);font-size:1.1rem;line-height:2.2;color:#f2ece0}
+.hd .r{display:block;margin-top:9px;font-size:.72rem;color:var(--ink-faint);line-height:1.95}
+.haqq-list{margin:10px 0 0;padding-inline-start:18px}
+.haqq-list li{font-size:.82rem;color:var(--ink-faint);line-height:1.95;margin-bottom:4px}
+
 /* ============ bottom nav ============ */
 nav.bottom{position:fixed;left:0;right:0;bottom:0;height:var(--nav-h);padding:0 6px env(safe-area-inset-bottom,0px);display:flex;align-items:stretch;z-index:45;
   background:linear-gradient(0deg, rgba(8,10,13,.98), rgba(8,10,13,.86));border-top:1px solid var(--line);backdrop-filter:blur(16px)}
@@ -381,6 +409,13 @@ nav.bottom a.on .i{filter:drop-shadow(0 0 8px rgba(200,161,90,.45))}
       </div>
     </div>
 
+    <a class="haqq-card" href="#haqq" data-go="haqq">
+      <span class="tag">كلمة حقّ</span>
+      <h3>بين الرحمة والتعظيم</h3>
+      <p>الترحّم على ميت مسلم دعاء، أما منحه ألقاب العظمة فشهادة لا نملكها. كلمةٌ في الفرق بين الحزن والتقديس، بالقرآن والحديث.</p>
+      <div class="more"><span>اقرأ القسم كاملًا</span><span>←</span></div>
+    </a>
+
     <div class="card" id="clockCard">
       <div class="clk-top">
         <div class="clk" id="clkTime">--:--:--</div>
@@ -444,6 +479,82 @@ nav.bottom a.on .i{filter:drop-shadow(0 0 8px rgba(200,161,90,.45))}
     </div>
 
     <div class="dua-ribbon">اللهم اجعل أثر محمد منير باقياً بعد رحيله</div>
+  </section>
+
+<section class="screen" id="screen-haqq">
+    <div class="haqq-head">
+      <span class="tag">كلمة حقّ</span>
+      <h1>بين الرحمة والتعظيم</h1>
+      <p class="haqq-lead">هذا الموقع دعاءٌ لرجلٍ صار إلى ربه، لا محكمةً على مصيره. لكنّ الرحمة شيء، والتعظيم شيء آخر، ولا يصحّ أن يتحوّل الحزن إلى ألقابٍ لا يملكها بشر.</p>
+    </div>
+
+    <div class="card">
+      <h2 class="haqq-h">١ · الرحمة ليست تعظيمًا</h2>
+      <p class="haqq-p">الترحّم على ميت مسلم دعاءٌ يُرفع إلى الله، ولا يملك أحد أن يمنعه. أما ما جرى في هذه الأيام فليس دعاءً فقط: ألقابٌ تُمنح في المنشورات وعلى الألسنة — «هرم رابع»، «زعيم»، «موسيقار الأجيال» — ورفعٌ إلى مقامٍ لم يضعه أحد.</p>
+      <p class="haqq-p">بين الدعاء وبين التقديس مسافة كاملة: الأول رحمةٌ نرجوها له، والثاني شهادةٌ نتحمّلها عنه، والشهادة لا تُقال مجاملة.</p>
+    </div>
+
+    <div class="card">
+      <h2 class="haqq-h">٢ · لا نملك مفاتيح الجنة والنار</h2>
+      <p class="haqq-p">لا نحكم لأحد بعينه بالجنة ولا بالنار، فذلك إلى الله وحده، ولا ندّعي علمًا بما ختم الله به عليه. لكنّ ذلك لا يُسقط عنّا وزن الأفعال؛ فحساب الناس في الدنيا شيء، وحكم الآخرة شيء آخر.</p>
+      <p class="haqq-p">الذي نملكه أن نقول الحق ونشهد به، وقد أمر الله بذلك حتى لو كان على أنفسنا وأهلنا:</p>
+      <div class="qv"><div class="t">﴿۞ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ ۚ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًۭا فَٱللَّهُ أَوْلَىٰ بِهِمَا ۖ فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ ۚ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًۭا﴾</div><span class="r">سورة النساء — الآية 135</span></div>
+      <p class="haqq-p">ومن هنا كان الثناء على الميت شهادةً لا مجاملة:</p>
+      <div class="hd"><div class="t">عَنْ أَنَسِ بْنِ مَالِكٍ رَضِيَ اللَّهُ عَنْهُ: أَنَّهُمْ مَرُّوا بِجَنَازَةٍ فَأَثْنَوْا عَلَيْهَا خَيْرًا، فَقَالَ النَّبِيُّ ﷺ: «وَجَبَتْ»، ثُمَّ مَرُّوا بِأُخْرَى فَأَثْنَوْا عَلَيْهَا شَرًّا، فَقَالَ: «وَجَبَتْ»، فَقَالَ عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ: مَا وَجَبَتْ؟ قَالَ: «هَذَا أَثْنَيْتُمْ عَلَيْهِ خَيْرًا فَوَجَبَتْ لَهُ الْجَنَّةُ، وَهَذَا أَثْنَيْتُمْ عَلَيْهِ شَرًّا فَوَجَبَتْ لَهُ النَّارُ، أَنْتُمْ شُهَدَاءُ اللَّهِ فِي الْأَرْضِ».</div><span class="r">رواه البخاري (١٣٦٧) واللفظ له، ومسلم (٩٤٩) — عن أنس بن مالك رضي الله عنه.</span></div>
+    </div>
+
+    <div class="card">
+      <h2 class="haqq-h">٣ · المجاهرة ليست كالذنب المستور</h2>
+      <p class="haqq-p">من أذنب في سرّه فأمره إلى ربه، وقد يستره الله ولا يعلم به أحد. أما من جاهر بالمعصية، وغنّاها للناس، وافتخر بها، وارتزق منها، فقد أضاف إلى الذنب نشره. وهذا هو الفرق الذي بيّنه النبي ﷺ:</p>
+      <div class="hd"><div class="t">«كُلُّ أُمَّتِي مُعَافًى إِلَّا الْمُجَاهِرِينَ، وَإِنَّ مِنَ الْمُجَاهَرَةِ أَنْ يَعْمَلَ الرَّجُلُ بِاللَّيْلِ عَمَلًا، ثُمَّ يُصْبِحَ وَقَدْ سَتَرَهُ اللَّهُ، فَيَقُولَ: يَا فُلَانُ عَمِلْتُ الْبَارِحَةَ كَذَا وَكَذَا، وَقَدْ بَاتَ يَسْتُرُهُ رَبُّهُ وَيُصْبِحُ يَكْشِفُ سِتْرَ اللَّهِ عَنْهُ»</div><span class="r">رواه البخاري (٦٠٦٩) عن أبي هريرة رضي الله عنه، ومسلم (٢٩٩٠).</span></div>
+      <p class="haqq-p">ووصف الله أقوامًا بأنهم كانوا يرون المنكر فلا يتناهون عنه:</p>
+      <div class="qv"><div class="t">﴿كَانُوا۟ لَا يَتَنَاهَوْنَ عَن مُّنكَرٍۢ فَعَلُوهُ ۚ لَبِئْسَ مَا كَانُوا۟ يَفْعَلُونَ﴾</div><span class="r">سورة المائدة — الآية 79</span></div>
+    </div>
+
+    <div class="card">
+      <h2 class="haqq-h">٤ · الطفولة ليست حجة</h2>
+      <p class="haqq-p">كثيرٌ منا نشأ على هذه الأغاني، وأنا واحد منهم، ولا أنكر ذلك. لكنّ ما اعتدناه صغارًا لا يصبح دليلًا على صحته كبارًا؛ إنما يصبح داعيًا لمراجعته. وقد حكى القرآن حجةً تشبه هذه تمامًا، قالها من ردّوا الحق لأنهم وجدوا عليه آباءهم:</p>
+      <div class="qv"><div class="t">﴿فَقَالَ ٱلْمَلَؤُا۟ ٱلَّذِينَ كَفَرُوا۟ مِن قَوْمِهِۦ مَا هَٰذَآ إِلَّا بَشَرٌۭ مِّثْلُكُمْ يُرِيدُ أَن يَتَفَضَّلَ عَلَيْكُمْ وَلَوْ شَآءَ ٱللَّهُ لَأَنزَلَ مَلَٰٓئِكَةًۭ مَّا سَمِعْنَا بِهَٰذَا فِىٓ ءَابَآئِنَا ٱلْأَوَّلِينَ﴾</div><span class="r">سورة المؤمنون — الآية 24</span></div>
+      <p class="haqq-p">ليس المطلوب إنكار ذكريات أحد، بل التوقف عن تقديمها كأنها تُحلّل ما حرّم الله.</p>
+    </div>
+
+    <div class="card">
+      <h2 class="haqq-h">٥ · حين يتحوّل الحرام إلى سيرة</h2>
+      <p class="haqq-p">مع مرور الزمن يتحوّل المنكر إلى ذكرى تُروى بإعجاب، ثم إلى سيرة تُلقَّن للأجيال. وهذا هو لبس الحق بالباطل وكتمانه:</p>
+      <div class="qv"><div class="t">﴿وَلَا تَلْبِسُوا۟ ٱلْحَقَّ بِٱلْبَٰطِلِ وَتَكْتُمُوا۟ ٱلْحَقَّ وَأَنتُمْ تَعْلَمُونَ﴾</div><span class="r">سورة البقرة — الآية 42</span></div>
+    </div>
+
+    <div class="card">
+      <h2 class="haqq-h">٦ · لماذا لا نسكت</h2>
+      <p class="haqq-p">الذي يُسكت كثيرين ليس العلم ولا الحجة، بل هيبة الناس وخوف اللوم. وقد حذّر النبي ﷺ من ذلك:</p>
+      <div class="hd"><div class="t">«لَا يَمْنَعَنَّ رَجُلًا هَيْبَةُ النَّاسِ أَنْ يَقُولَ بِحَقٍّ إِذَا عَلِمَهُ»</div><span class="r">رواه الترمذي (٢١٩١) وابن ماجه (٤٠٠٧) عن أبي سعيد الخدري رضي الله عنه؛ قال الترمذي: حسن صحيح، وصححه الألباني في «السلسلة الصحيحة» (١٦٨).</span></div>
+      <p class="haqq-p">ووصف الله من يحبهم بأنهم لا يخافون لومة لائم:</p>
+      <div class="qv"><div class="t">﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ مَن يَرْتَدَّ مِنكُمْ عَن دِينِهِۦ فَسَوْفَ يَأْتِى ٱللَّهُ بِقَوْمٍۢ يُحِبُّهُمْ وَيُحِبُّونَهُۥٓ أَذِلَّةٍ عَلَى ٱلْمُؤْمِنِينَ أَعِزَّةٍ عَلَى ٱلْكَٰفِرِينَ يُجَٰهِدُونَ فِى سَبِيلِ ٱللَّهِ وَلَا يَخَافُونَ لَوْمَةَ لَآئِمٍۢ ۚ ذَٰلِكَ فَضْلُ ٱللَّهِ يُؤْتِيهِ مَن يَشَآءُ ۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ﴾</div><span class="r">سورة المائدة — الآية 54</span></div>
+    </div>
+
+    <div class="card">
+      <h2 class="haqq-h">٧ · الموت لا يغيّر حكم الفعل</h2>
+      <p class="haqq-p">ليس في موت الإنسان ما يجعل الحرام حلالًا، ولا ما يُسقط واجب النصح. والحديث الذي يُتذرّع به كثيرًا — «اذكروا محاسن موتاكم» — حديث ضعيف لا يثبت عن النبي ﷺ؛ رواه أبو داود والترمذي، وضعّفه الألباني.</p>
+      <p class="haqq-p">فلا نحتاج إلى تبرير، ولا إلى صمتٍ يُشبه الرضا.</p>
+    </div>
+
+    <div class="card">
+      <h2 class="haqq-h">٨ · ميزان واحد للجميع</h2>
+      <p class="haqq-p">نحن لا نسبّ أحدًا، ولا نشمت في مصيبة، ولا نوزّع الجنة والنار، ولا نتكلم في مصير رجلٍ صار إلى ربه. لكننا في الوقت نفسه لا نشارك في تعظيم ما حرّم الله، ولا نمنح ألقاب العظمة لأحد، ولا نسمّي المعصية فنا.</p>
+      <p class="haqq-p">نسأل الله أن يرحمه ويرحمنا، وأن يجعلنا ممن يقولون الحق ولو على أنفسهم.</p>
+    </div>
+
+    <div class="card">
+      <h2 class="haqq-h">المصادر</h2>
+      <ul class="haqq-list">
+        <li>الآيات: القرآن الكريم، النص العثماني — المؤمنون ٢٤ · النساء ١٣٥ · المائدة ٥٤ · المائدة ٧٩ · البقرة ٤٢.</li>
+        <li>الأحاديث: صحيح البخاري (١٣٦٧ · ٦٠٦٩) · صحيح مسلم (٩٤٩ · ٢٩٩٠) · سنن الترمذي (٢١٩١) · سنن ابن ماجه (٤٠٠٧).</li>
+        <li>حديث «اذكروا محاسن موتاكم»: رواه أبو داود والترمذي، وضعّفه الألباني.</li>
+        <li>كل الآيات كاملة بنصها، وكل حديث بمصدره وراويه وحكمه — بدون اختصار أو تصرّف.</li>
+      </ul>
+    </div>
+
+    <div class="dua-ribbon">اللهم اغفر لمحمد منير وارحمه، واغفر لنا وارحمنا، واجعلنا من أهل العدل والقول السديد</div>
   </section>
 
   <section class="screen" id="screen-quran">
@@ -734,6 +845,10 @@ nav.bottom a.on .i{filter:drop-shadow(0 0 8px rgba(200,161,90,.45))}
       </div>
     </div>
 
+    <a class="card" href="#haqq" data-go="haqq" style="display:block">
+      <div class="row" style="justify-content:space-between"><div><b>كلمة حقّ — بين الرحمة والتعظيم</b><div class="note">الرحمة ليست تعظيمًا، والموت لا يغيّر حكم الفعل.</div></div><svg width="18" height="18"><use href="#i-back"/></svg></div>
+    </a>
+
     <div class="card">
       <b>فنه</b>
       <div class="note" style="margin-top:8px">
@@ -798,7 +913,7 @@ nav.bottom a.on .i{filter:drop-shadow(0 0 8px rgba(200,161,90,.45))}
     </div>
 
     <div class="card" style="text-align:center">
-      <div class="note">صُنع في ذكراه — <b>Eng Amer Karim</b></div>
+      <div class="note">صُنع في ذكراه — <b>Amer Karim</b></div>
     </div>
 
     <div class="dua-ribbon">اللهم اجعل هذا الموقع أثراً باقياً لمحمد منير</div>
@@ -1004,7 +1119,7 @@ nav.bottom a.on .i{filter:drop-shadow(0 0 8px rgba(200,161,90,.45))}
   }
 
   /* ---------------- router ---------------- */
-  var SCREENS = ['home', 'quran', 'reader', 'adhkar', 'dua', 'tasbih', 'prayer', 'seerah', 'about'];
+  var SCREENS = ['home', 'haqq', 'quran', 'reader', 'adhkar', 'dua', 'tasbih', 'prayer', 'seerah', 'about'];
   function show(name, arg) {
     if (SCREENS.indexOf(name) < 0) name = 'home';
     SCREENS.forEach(function (s) {
@@ -1511,6 +1626,7 @@ nav.bottom a.on .i{filter:drop-shadow(0 0 8px rgba(200,161,90,.45))}
 
   $('#menuBtn').addEventListener('click', function () {
     openSheet('المزيد', [
+      { t: 'كلمة حقّ', d: 'بين الرحمة والتعظيم — القرآن والحديث', f: function () { location.hash = '#haqq'; } },
       { t: 'الدعاء', d: 'دعاء لمحمد منير وأدعية مأثورة', f: function () { location.hash = '#dua'; } },
       { t: 'سيرته وأعماله', d: 'بطاقة · ألبومات · أفلام', f: function () { location.hash = '#seerah'; } },
       { t: 'المصحف', d: '١١٤ سورة كاملة', f: function () { location.hash = '#quran'; } },

@@ -1,5 +1,5 @@
 /* أثر محمد منير — service worker */
-const VERSION='athar-mounir-v2';
+const VERSION='athar-mounir-v3';
 const CORE=['./','./index.html','./docs.html','./data.json','./manifest.webmanifest'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(VERSION).then(c=>Promise.all(CORE.map(u=>c.add(new Request(u,{cache:'reload'})).catch(()=>{})))));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==VERSION).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});
